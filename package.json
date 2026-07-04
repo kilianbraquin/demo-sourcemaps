@@ -1,0 +1,17 @@
+{
+  "name": "sourcemaps",
+  "type": "module",
+  "scripts": {
+    "preview": "vite build && vite preview"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.8.0",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "vite": "^8.1.3"
+  }
+}
